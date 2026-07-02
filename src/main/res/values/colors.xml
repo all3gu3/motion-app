@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cake Colors -->
+    <color name="cake_green">#89F8CE</color>
+    <color name="cake_lemon">#F5FAC7</color>
+    <color name="cake_pink">#DEC8ED</color>
+    <color name="cake_purple">#CC99F9</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface1">#FFFB97</color>
+    <color name="surface2">#97FFCF</color>
+    <color name="surface3">#2FE1D6</color>
+    <color name="surface4">#38C6BD</color>
+    
+    <!-- Aqua Colors -->
+    <color name="aqua1">#E8FFE8</color>
+    <color name="aqua2">#A6FFF2</color>
+    <color name="aqua3">#74F9FF</color>
+    <color name="aqua4">#00E0FF</color>
+    
+    <!-- Dark Colors -->
+    <color name="dark1">#404258</color>
+    <color name="dark2">#474E68</color>
+    <color name="dark3">#50577A</color>
+    <color name="dark4">#6B728E</color>
+    
+    <!-- Light Colors -->
+    <color name="light1">#F5F5F5</color>
+    <color name="starshine">#FFF4E0</color>
+    
+</resources>
+

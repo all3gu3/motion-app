@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Simple music note icon for Motion Music -->
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="10.8"
+        android:translateY="10.8">
+        
+        <!-- Music note -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M45,30 L45,70 Q45,75 42,77 Q39,79 35,77 Q31,75 31,70 Q31,65 35,63 Q39,61 45,63 L45,40 L65,35 L65,60 Q65,65 62,67 Q59,69 55,67 Q51,65 51,60 Q51,55 55,53 Q59,51 65,53 L65,25 Z"/>
+        
+        <!-- Motion waves -->
+        <path
+            android:fillColor="#90CAF9"
+            android:fillAlpha="0.6"
+            android:pathData="M20,45 Q25,40 30,45 T40,45"
+            android:strokeWidth="2"
+            android:strokeColor="#90CAF9"/>
+        <path
+            android:fillColor="#90CAF9"
+            android:fillAlpha="0.4"
+            android:pathData="M70,50 Q75,45 80,50 T90,50"
+            android:strokeWidth="2"
+            android:strokeColor="#90CAF9"/>
+    </group>
+</vector>
+

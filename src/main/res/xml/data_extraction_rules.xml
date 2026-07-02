@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude files that should not be backed up -->
+    </cloud-backup>
+</data-extraction-rules>
+

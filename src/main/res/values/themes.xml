@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 
+        Base application theme for Compose.
+        This is a minimal theme since Material 3 theming is handled in Compose (Theme.kt).
+        Uses the Android system theme as parent to avoid Material 3 XML dependency issues.
+    -->
+    <style name="Theme.GoldenTrash" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/starshine</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Background color for launch screen -->
+        <item name="android:windowBackground">@color/starshine</item>
+    </style>
+</resources>
+
